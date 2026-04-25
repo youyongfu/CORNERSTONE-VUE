@@ -7,7 +7,7 @@
 
         <el-container>
             <el-header>
-                <strong>ONE-PIECE后台管理系统</strong>
+                <strong>基石后台管理系统</strong>
                 <div class="header-avatar">
                     <!-- 头像-->
                     <el-avatar size="medium">

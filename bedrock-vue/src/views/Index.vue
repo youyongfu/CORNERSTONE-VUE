@@ -1,5 +1,5 @@
 <template>
-    <el-empty description="ONE-PIECE后台管理系统"></el-empty>
+    <el-empty description="基石后台管理系统"></el-empty>
 </template>
 
 <script>
