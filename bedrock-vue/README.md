@@ -1,4 +1,4 @@
-# one-piece-vue
+# CORNERSTONE-VUE
 
 ## Project setup
 ```
