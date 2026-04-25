@@ -2,7 +2,7 @@
     <div id="app">
         <el-row type="flex" class="row-bg" justify="center">
             <el-col :xl="6" :lg="7">
-                <h2>欢迎来到one-piece管理系统</h2>
+                <h2>欢迎来到基石管理系统</h2>
                 <el-image :src="require('@/assets/fm.jpeg')" style="height: 180px;width: 250px"></el-image>
                 <p>为什么遇到如此强大的敌人你也不愿逃跑？</p>
                 <p>那是因为身后，有至爱之人。</p>
