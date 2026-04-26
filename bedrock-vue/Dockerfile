@@ -3,7 +3,7 @@ WORKDIR /app
 # 复制所有依赖描述文件
 COPY package*.json ./
 # 使用 npm ci 严格按照 lock 文件安装
-RUN npm config set registry https://registry.npmmirror.com && npm ci
+RUN npm ci --registry=https://registry.npmmirror.com
 COPY . .
 RUN npm run build
 
