@@ -2,7 +2,7 @@ FROM node:20-alpine as builder
 WORKDIR /app
 
 # 复制依赖清单（需要 package-lock.json）
-COPY package*.json package-lock.json ./
+COPY package*.json ./
 
 # 严格按 lock 文件安装，不会改变版本
 RUN npm ci --registry=https://registry.npmmirror.com
