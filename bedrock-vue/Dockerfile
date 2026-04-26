@@ -8,7 +8,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --registry=https://registry.npmmirror.com
 
 # 第三步：复制源码并构建
-COPY . .
+COPY package*.json ./
 RUN npm run build
 
 # 第二阶段：Nginx 运行
