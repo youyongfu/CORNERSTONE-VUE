@@ -1,17 +1,15 @@
 FROM node:20-alpine as builder
 WORKDIR /app
 
-# 第一步：先复制所有依赖清单文件（包括 lock 文件）
-COPY package.json package-lock.json ./
-
-# 第二步：再用 npm ci 精确安装依赖
-RUN npm ci --registry=https://registry.npmmirror.com
-
-# 第三步：复制源码并构建
+# 复制依赖清单（通配符，防止 lock 文件缺失导致失败）
 COPY package*.json ./
+
+# 使用 npm install 代替 npm ci（依然会使用现有的 lock 文件，若没有则会生成）
+RUN npm install --registry=https://registry.npmmirror.com
+
+COPY . .
 RUN npm run build
 
-# 第二阶段：Nginx 运行
 FROM nginx:stable-alpine
 COPY --from=builder /app/dist /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
