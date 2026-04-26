@@ -4,7 +4,8 @@ WORKDIR /app
 COPY package*.json ./
 # 使用 npm ci 严格按照 lock 文件安装
 RUN npm ci --registry=https://registry.npmmirror.com
-COPY package.json package-lock.json ./
+COPY package.json ./
+COPY package-lock.json ./
 RUN npm run build
 
 # 第二阶段保持不变
