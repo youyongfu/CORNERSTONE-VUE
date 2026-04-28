@@ -19,7 +19,7 @@
             </el-form-item>
         </el-form>
 
-        <el-table ref="multipleTable" :data="tableData" tooltip-effect="dark" border stripe @selection-change="handleSelectionChange" v-loading="loading">
+        <el-table ref="multipleTable" :data="tableData" row-key="id" tooltip-effect="dark" border stripe @selection-change="handleSelectionChange" v-loading="loading">
 
             <el-table-column type="selection" min-width="3"></el-table-column>
 
