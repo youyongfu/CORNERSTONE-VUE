@@ -65,6 +65,7 @@ router.beforeEach((to, from, next) => {
     if(to.path == "/login"){
         //登录页放行
         next()
+        return;
     }else if(!token){
         next({path: '/login'})
     }else if(token && !hasNav){
